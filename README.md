@@ -1,0 +1,2 @@
+# A-Java-Console-Pisonet-Sales-Logger-and-Free-Play-Credit-Tracker
+The purpose of this study is to develop a Java Console Pisonet Sales Logger and Free-Play Credit Tracker that will address the challenges associated with manual recording and monitoring in Pisonet shops. The proposed system aims to provide an efficient way to log daily and yearly earnings, track free-play credit usage, and store records 
